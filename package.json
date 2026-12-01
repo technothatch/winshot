@@ -1,6 +1,6 @@
 {
   "name": "@technothatch/winshot",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Screenshot capture for AI agents on Windows. Capture the screen or a region via CLI/MCP.",
   "license": "MIT",
   "type": "module",
